@@ -2,12 +2,12 @@ GEM
   remote: https://rubygems.org/
   specs:
     mapkick-rb (0.3.0)
-    rack (3.2.8)
+    rack (3.2.9)
     rackup (2.3.1)
       rack (>= 3)
-    roda (3.103.0)
+    roda (3.110.0)
       rack
-    tilt (2.7.0)
+    tilt (2.9.0)
 
 PLATFORMS
   arm64-darwin-21
@@ -17,8 +17,8 @@ PLATFORMS
 DEPENDENCIES
   mapkick-rb
   rackup (~> 2.3)
-  roda (~> 3.103)
-  tilt (~> 2.7)
+  roda (~> 3.110)
+  tilt (~> 2.9)
 
 BUNDLED WITH
    2.4.3
