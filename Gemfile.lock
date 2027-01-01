@@ -5,9 +5,9 @@ GEM
     rack (3.2.9)
     rackup (2.3.1)
       rack (>= 3)
-    roda (3.110.0)
+    roda (3.111.0)
       rack
-    tilt (2.9.0)
+    tilt (2.10.0)
 
 PLATFORMS
   arm64-darwin-21
@@ -17,8 +17,8 @@ PLATFORMS
 DEPENDENCIES
   mapkick-rb
   rackup (~> 2.3)
-  roda (~> 3.110)
-  tilt (~> 2.9)
+  roda (~> 3.111)
+  tilt (~> 2.10)
 
 BUNDLED WITH
    2.4.3
